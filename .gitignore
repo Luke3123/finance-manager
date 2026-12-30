@@ -1,0 +1,5 @@
+bin/
+obj/
+.vs/
+finance.json
+finance.tmp
