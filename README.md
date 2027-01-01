@@ -20,7 +20,7 @@ Everything is saved in `finance.json`, in the folder where you run it. It works 
 You need the [.NET 10 SDK](https://dotnet.microsoft.com/download).
 
 ```
-git clone https://github.com/Luke3123/finance-manager.git
+git clone https://github.com/lukasscruzz/finance-manager.git
 cd finance-manager
 dotnet run --project app
 ```
